@@ -10,7 +10,7 @@ Este projeto é uma API construída com .NET 8 usando o padrão **Minimal API**,
 
 - .NET 8 (Minimal API)
 - Entity Framework Core
-- SQL Server (Regulus)
+- SQL Server
 - Migrations
 ---
 
