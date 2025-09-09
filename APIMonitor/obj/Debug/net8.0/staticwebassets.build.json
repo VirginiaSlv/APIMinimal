@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "bYys+taesPuMG1xX9NI4EiQamMKbP5smCfsMBENPeLs=",
+  "Source": "APIMonitor",
+  "BasePath": "_content/APIMonitor",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
